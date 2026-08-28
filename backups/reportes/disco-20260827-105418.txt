@@ -1,0 +1,14 @@
+===============================
+REPORTE DE DISCO
+Fecha: jue 27 ago 2026 10:54:18 -03
+===============================
+
+S.ficheros     Tamaño Usados  Disp Uso% Montado en
+udev             1,9G      0  1,9G   0% /dev
+tmpfs            393M   1,5M  391M   1% /run
+/dev/sda1         38G    14G   22G  39% /
+tmpfs            2,0G    71M  1,9G   4% /dev/shm
+tmpfs            1,0M      0  1,0M   0% /run/credentials/systemd-journald.service
+tmpfs            5,0M   8,0K  5,0M   1% /run/lock
+tmpfs            2,0G   2,6M  2,0G   1% /tmp
+tmpfs            393M   108K  393M   1% /run/user/1000
